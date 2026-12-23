@@ -34,7 +34,7 @@ bool isLucky(int n)
 void zad1()
 {
     int num;
-    std::cout << "Задание 1: Счастливое число\n";
+    std::cout << "Задание 1\n";
     std::cout << "Введите целое шестизначное число: ";
     std::cin >> num;
 
@@ -74,7 +74,7 @@ int swapDigits(int n)
 void zad2()
 {
     int num;
-    std::cout << "Задание 2: Перестановка цифр\n";
+    std::cout << "Задание 2\n";
     std::cout << "Введите четырехзначное число: ";
     std::cin >> num;
 
@@ -104,7 +104,7 @@ int findMaxOfSeven()
 
 void zad3()
 {
-    std::cout << "Задание 3: Максимум из 7 чисел\n";
+    std::cout << "Задание 3\n";
     std::cout << "Введите 7 целых чисел:\n\n";
     int result = findMaxOfSeven();
     std::cout << "\nМаксимальное число: " << result << "\n";
@@ -144,7 +144,6 @@ int main()
         }
         else if (choose == 0)
         {
-            std::cout << "Выход из программы...\n";
             break;
         }
         else
